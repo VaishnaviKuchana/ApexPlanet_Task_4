@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Online Store</h1>
+        <p>Find your favourite products</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Our Products</h2>
+
+        <div class="filters">
+            <div>
+                <label for="categoryFilter">Filter by Category:</label>
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="clothing">Clothing</option>
+                    <option value="accessories">Accessories</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="sortFilter">Sort by Price:</label>
+                <select id="sortFilter">
+                    <option value="default">Default</option>
+                    <option value="low">Low to High</option>
+                    <option value="high">High to Low</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="productContainer" class="product-container"></div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Online Store</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
